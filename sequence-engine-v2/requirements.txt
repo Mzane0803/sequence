@@ -1,0 +1,21 @@
+# Core
+httpx>=0.27.0
+asyncio-mqtt>=0.16.0
+anthropic>=0.49.0
+
+# Polymarket SDK
+py-clob-client-v2>=0.1.0
+
+# Kalshi auth (RSA-PSS signing)
+cryptography>=42.0.0
+
+# Data
+pandas>=2.2.0
+numpy>=1.26.0
+
+# WebSocket streaming
+websockets>=12.0
+
+# Utilities
+python-dotenv>=1.0.0
+rich>=13.0.0          # pretty console output

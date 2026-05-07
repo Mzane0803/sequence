@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sequence-api
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 api.py --host 0.0.0.0
+    healthCheckPath: /health
+    envVars:
+      - key: SEQUENCE_ALLOWED_ORIGIN
+        value: "*"
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: NEWSAPI_KEY
+        sync: false
